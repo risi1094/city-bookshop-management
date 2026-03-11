@@ -1,0 +1,19 @@
+# Compiled class files
+*.class
+bin/
+
+# Temporary files
+tmpclaude-*-cwd
+**/tmpclaude-*-cwd
+
+# Runtime data files
+data/*.dat
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
